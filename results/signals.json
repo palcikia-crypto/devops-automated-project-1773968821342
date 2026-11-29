@@ -1,20 +1,35 @@
 {
- "updated": "2026-11-29T02:30:05Z",
+ "updated": "2026-11-29T10:55:43Z",
  "scanned": 200,
  "signals": [
   {
    "strategy": "vols",
-   "slug": "will-bitcoin-reach-160000-by-december-31-2026-934-934-164",
-   "question": "Will Bitcoin reach $160,000 by December 31, 2026?",
+   "slug": "btc-updown-5m-1795949400",
+   "question": "Bitcoin Up or Down - November 29, 5:50AM-5:55AM ET",
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 1871 против среднего 379",
-   "liq": 137285,
-   "v24": 1871,
+   "note": "объём 24ч 2892 против среднего 413",
+   "liq": 159147,
+   "v24": 2892,
    "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 32.9,
+   "end": "2026-11-29",
+   "days_left": 0.0,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-xrp-reach-3-in-november-2026",
+   "question": "Will XRP reach $3.00 in November?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 31090 против среднего 5599",
+   "liq": 134892,
+   "v24": 31090,
+   "z": 0.0,
+   "end": "2026-12-01",
+   "days_left": 1.5,
    "tradeable": false
   }
  ]
