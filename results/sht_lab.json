@@ -106117,7 +106117,7 @@
     13363
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794453300": {
   "series": "btc-up-or-down-15m",
@@ -106140,7 +106140,7 @@
     13363
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-15m-1794454200": {
   "series": "btc-up-or-down-15m",
@@ -106163,7 +106163,7 @@
     13363
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794455100": {
   "series": "btc-up-or-down-15m",
@@ -107585,7 +107585,7 @@
     7230
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794453300": {
   "series": "eth-up-or-down-15m",
@@ -107608,7 +107608,7 @@
     7230
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794454200": {
   "series": "eth-up-or-down-15m",
@@ -107631,7 +107631,7 @@
     7224
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794455100": {
   "series": "eth-up-or-down-15m",
@@ -110871,7 +110871,7 @@
     12147
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-5m-1794453000": {
   "series": "btc-up-or-down-5m",
@@ -110888,7 +110888,7 @@
     12100
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-5m-1794453300": {
   "series": "btc-up-or-down-5m",
@@ -110905,7 +110905,7 @@
     12069
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-5m-1794453600": {
   "series": "btc-up-or-down-5m",
@@ -110922,7 +110922,7 @@
     12613
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-5m-1794453900": {
   "series": "btc-up-or-down-5m",
@@ -110939,7 +110939,7 @@
     12469
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-5m-1794454200": {
   "series": "btc-up-or-down-5m",
@@ -110956,7 +110956,7 @@
     12582
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-5m-1794454500": {
   "series": "btc-up-or-down-5m",
@@ -110973,7 +110973,7 @@
     12583
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-5m-1794454800": {
   "series": "btc-up-or-down-5m",
@@ -110990,7 +110990,7 @@
     12492
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-5m-1794455100": {
   "series": "btc-up-or-down-5m",
@@ -112251,7 +112251,7 @@
     8800
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-5m-1794453000": {
   "series": "eth-up-or-down-5m",
@@ -112268,7 +112268,7 @@
     8800
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-5m-1794453300": {
   "series": "eth-up-or-down-5m",
@@ -112285,7 +112285,7 @@
     9281
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-5m-1794453600": {
   "series": "eth-up-or-down-5m",
@@ -112302,7 +112302,7 @@
     9281
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-5m-1794453900": {
   "series": "eth-up-or-down-5m",
@@ -112319,7 +112319,7 @@
     9171
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-5m-1794454200": {
   "series": "eth-up-or-down-5m",
@@ -112336,7 +112336,7 @@
     9281
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-5m-1794454500": {
   "series": "eth-up-or-down-5m",
@@ -112353,7 +112353,7 @@
     9281
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-5m-1794454800": {
   "series": "eth-up-or-down-5m",
@@ -112370,7 +112370,7 @@
     9171
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-5m-1794455100": {
   "series": "eth-up-or-down-5m",
@@ -113597,7 +113597,7 @@
     3292
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "sol-updown-5m-1794452700": {
   "series": "sol-up-or-down-5m",
@@ -113614,7 +113614,7 @@
     3292
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "sol-updown-5m-1794453000": {
   "series": "sol-up-or-down-5m",
@@ -113631,7 +113631,7 @@
     3292
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "sol-updown-5m-1794453300": {
   "series": "sol-up-or-down-5m",
@@ -113648,7 +113648,7 @@
     3642
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "sol-updown-5m-1794453600": {
   "series": "sol-up-or-down-5m",
@@ -113665,7 +113665,7 @@
     3772
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "sol-updown-5m-1794453900": {
   "series": "sol-up-or-down-5m",
@@ -113682,7 +113682,7 @@
     3662
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "sol-updown-5m-1794454200": {
   "series": "sol-up-or-down-5m",
@@ -113699,7 +113699,7 @@
     3772
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "sol-updown-5m-1794454500": {
   "series": "sol-up-or-down-5m",
@@ -113716,7 +113716,7 @@
     3773
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "sol-updown-5m-1794454800": {
   "series": "sol-up-or-down-5m",
