@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-02T10:41:56Z",
+ "updated": "2026-12-03T12:57:20Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 1 из 8 гипотез.",
  "settled_this_run": 30,
  "backfilled": 0,
- "base_up_rate": 0.485,
+ "base_up_rate": 0.486,
  "data": {
   "windows": 5176,
-  "settled": 4969,
+  "settled": 4999,
   "snaps": 10436,
-  "span_h": 140.2,
+  "span_h": 140.9,
   "hist": 1809
  },
  "model": {
@@ -373,50 +373,50 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 547,
-   "p_after_up": 0.644,
-   "n_dn": 574,
-   "p_after_dn": 0.34
+   "n_up": 552,
+   "p_after_up": 0.647,
+   "n_dn": 575,
+   "p_after_dn": 0.341
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 352,
-   "p_after_up": 0.554,
-   "n_dn": 378,
-   "p_after_dn": 0.397
+   "n_up": 356,
+   "p_after_up": 0.559,
+   "n_dn": 379,
+   "p_after_dn": 0.398
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 195,
-   "p_after_up": 0.59,
+   "n_up": 198,
+   "p_after_up": 0.596,
    "n_dn": 228,
    "p_after_dn": 0.342
   },
   {
    "tag": "sht5",
    "k": 1,
-   "n_up": 1865,
-   "p_after_up": 0.731,
-   "n_dn": 1981,
-   "p_after_dn": 0.253
+   "n_up": 1876,
+   "p_after_up": 0.73,
+   "n_dn": 1994,
+   "p_after_dn": 0.254
   },
   {
    "tag": "sht5",
    "k": 2,
-   "n_up": 1363,
+   "n_up": 1370,
    "p_after_up": 0.726,
-   "n_dn": 1479,
-   "p_after_dn": 0.253
+   "n_dn": 1488,
+   "p_after_dn": 0.254
   },
   {
    "tag": "sht5",
    "k": 3,
-   "n_up": 989,
+   "n_up": 994,
    "p_after_up": 0.688,
-   "n_dn": 1104,
-   "p_after_dn": 0.284
+   "n_dn": 1110,
+   "p_after_dn": 0.286
   }
  ],
  "hours": [
@@ -476,8 +476,8 @@
   },
   {
    "hour": 9,
-   "n": 196,
-   "up_rate": 0.439,
+   "n": 226,
+   "up_rate": 0.46,
    "flag": false
   },
   {
@@ -567,12 +567,12 @@
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.493,
-   "after_down": 0.484
+   "after_up": 0.494,
+   "after_down": 0.485
   },
   "n_est": {
-   "up": 1679,
-   "down": 1794
+   "up": 1695,
+   "down": 1799
   },
   "oos": {
    "n": 4,
@@ -683,9 +683,9 @@
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.493, P(Up|после Down)=0.484",
-   "is_n": 3473,
-   "is_v": "P(up|up)=0.493",
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.494, P(Up|после Down)=0.485",
+   "is_n": 3494,
+   "is_v": "P(up|up)=0.494",
    "oos_n": 4,
    "oos_v": 0.136,
    "ok": false,
