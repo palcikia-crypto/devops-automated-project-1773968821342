@@ -7,7 +7,7 @@
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.855,
-   "last": 0.855,
+   "last": 0.8835,
    "shares": 99.02,
    "usd": 84.75,
    "opened": "2026-12-04T08:16:06Z",
@@ -19,7 +19,7 @@
    "outcome": "Yes",
    "strategy": "fav",
    "entry": 0.882,
-   "last": 0.882,
+   "last": 0.892,
    "shares": 95.99,
    "usd": 84.75,
    "opened": "2026-12-04T08:16:06Z",
@@ -1472,19 +1472,23 @@
   [
    "2026-12-04T08:16:06Z",
    1694.79
+  ],
+  [
+   "2026-12-04T17:08:51Z",
+   1698.57
   ]
  ],
- "runs": 133,
+ "runs": 134,
  "stats": {
-  "equity": 1694.79,
+  "equity": 1698.57,
   "cash": 1525.46,
   "open": 2,
   "trades": 77,
   "wins": 40,
   "winrate": 51.9,
-  "pnl_pct": 69.48,
-  "updated": "2026-12-04T08:16:06Z",
-  "runs": 133,
+  "pnl_pct": 69.86,
+  "updated": "2026-12-04T17:08:51Z",
+  "runs": 134,
   "sht_open": 0,
   "sht_trades": 71,
   "sht_pnl": 702.77
