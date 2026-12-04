@@ -1,18 +1,6 @@
 {
- "cash": 1525.4609162283155,
+ "cash": 1592.8755640983154,
  "positions": {
-  "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": {
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "outcome": "No",
-   "strategy": "fav",
-   "entry": 0.855,
-   "last": 0.8835,
-   "shares": 99.02,
-   "usd": 84.75,
-   "opened": "2026-12-04T08:16:06Z",
-   "epoch": 1796372166.355873
-  },
   "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111": {
    "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
@@ -950,6 +938,18 @@
    "opened": "2026-11-08T02:29:10Z",
    "closed": "2026-11-22T08:37:27Z",
    "reason": "макс. срок 14 дней"
+  },
+  {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "outcome": "No",
+   "entry": 0.855,
+   "exit": 0.6815,
+   "ret_pct": -20.49,
+   "strategy": "fav",
+   "opened": "2026-12-04T08:16:06Z",
+   "closed": "2026-12-04T23:55:30Z",
+   "reason": "стоп-лосс -10%"
   }
  ],
  "curve": [
@@ -1476,19 +1476,23 @@
   [
    "2026-12-04T17:08:51Z",
    1698.57
+  ],
+  [
+   "2026-12-04T23:55:32Z",
+   1678.5
   ]
  ],
- "runs": 134,
+ "runs": 135,
  "stats": {
-  "equity": 1698.57,
-  "cash": 1525.46,
-  "open": 2,
-  "trades": 77,
+  "equity": 1678.5,
+  "cash": 1592.88,
+  "open": 1,
+  "trades": 78,
   "wins": 40,
-  "winrate": 51.9,
-  "pnl_pct": 69.86,
-  "updated": "2026-12-04T17:08:51Z",
-  "runs": 134,
+  "winrate": 51.3,
+  "pnl_pct": 67.85,
+  "updated": "2026-12-04T23:55:32Z",
+  "runs": 135,
   "sht_open": 0,
   "sht_trades": 71,
   "sht_pnl": 702.77
