@@ -1,6 +1,31 @@
 {
- "cash": 1694.9565735870174,
- "positions": {},
+ "cash": 1525.4609162283155,
+ "positions": {
+  "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "outcome": "No",
+   "strategy": "fav",
+   "entry": 0.855,
+   "last": 0.855,
+   "shares": 99.02,
+   "usd": 84.75,
+   "opened": "2026-12-04T08:16:06Z",
+   "epoch": 1796372166.355873
+  },
+  "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111": {
+   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
+   "outcome": "Yes",
+   "strategy": "fav",
+   "entry": 0.882,
+   "last": 0.882,
+   "shares": 95.99,
+   "usd": 84.75,
+   "opened": "2026-12-04T08:16:06Z",
+   "epoch": 1796372166.3558798
+  }
+ },
  "closed": [
   {
    "question": "Bitcoin Up or Down - November 8, 4:30AM-4:45AM ET",
@@ -1443,24 +1468,31 @@
   [
    "2026-12-03T12:57:12Z",
    1694.96
+  ],
+  [
+   "2026-12-04T08:16:06Z",
+   1694.79
   ]
  ],
- "runs": 132,
+ "runs": 133,
  "stats": {
-  "equity": 1694.96,
-  "cash": 1694.96,
-  "open": 0,
+  "equity": 1694.79,
+  "cash": 1525.46,
+  "open": 2,
   "trades": 77,
   "wins": 40,
   "winrate": 51.9,
-  "pnl_pct": 69.5,
-  "updated": "2026-12-03T12:57:12Z",
-  "runs": 132,
+  "pnl_pct": 69.48,
+  "updated": "2026-12-04T08:16:06Z",
+  "runs": 133,
   "sht_open": 0,
   "sht_trades": 71,
   "sht_pnl": 702.77
  },
- "done_keys": {},
+ "done_keys": {
+  "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": "2026-12-04T08:16:06Z",
+  "will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111": "2026-12-04T08:16:06Z"
+ },
  "cal": [
   {
    "p": 0.3625,
