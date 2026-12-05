@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T23:55:45Z",
+ "updated": "2026-12-05T06:54:15Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 0 из 8 гипотез.",
  "settled_this_run": 30,
  "backfilled": 0,
- "base_up_rate": 0.483,
+ "base_up_rate": 0.482,
  "data": {
   "windows": 5176,
-  "settled": 5089,
+  "settled": 5119,
   "snaps": 10436,
-  "span_h": 143.0,
+  "span_h": 146.8,
   "hist": 1809
  },
  "model": {
@@ -373,26 +373,26 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 555,
-   "p_after_up": 0.645,
-   "n_dn": 589,
-   "p_after_dn": 0.336
+   "n_up": 568,
+   "p_after_up": 0.641,
+   "n_dn": 606,
+   "p_after_dn": 0.338
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 358,
-   "p_after_up": 0.556,
-   "n_dn": 391,
-   "p_after_dn": 0.391
+   "n_up": 364,
+   "p_after_up": 0.552,
+   "n_dn": 401,
+   "p_after_dn": 0.394
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 199,
-   "p_after_up": 0.593,
-   "n_dn": 238,
-   "p_after_dn": 0.332
+   "n_up": 201,
+   "p_after_up": 0.592,
+   "n_dn": 243,
+   "p_after_dn": 0.329
   },
   {
    "tag": "sht5",
@@ -494,26 +494,26 @@
   },
   {
    "hour": 12,
-   "n": 185,
-   "up_rate": 0.514,
+   "n": 192,
+   "up_rate": 0.516,
    "flag": false
   },
   {
    "hour": 13,
-   "n": 192,
+   "n": 200,
    "up_rate": 0.49,
    "flag": false
   },
   {
    "hour": 14,
-   "n": 192,
-   "up_rate": 0.578,
+   "n": 200,
+   "up_rate": 0.565,
    "flag": false
   },
   {
    "hour": 15,
-   "n": 192,
-   "up_rate": 0.479,
+   "n": 199,
+   "up_rate": 0.477,
    "flag": false
   },
   {
@@ -567,12 +567,12 @@
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.492,
-   "after_down": 0.482
+   "after_up": 0.495,
+   "after_down": 0.483
   },
   "n_est": {
-   "up": 1720,
-   "down": 1837
+   "up": 1738,
+   "down": 1840
   },
   "oos": {
    "n": 4,
@@ -683,9 +683,9 @@
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.492, P(Up|после Down)=0.482",
-   "is_n": 3557,
-   "is_v": "P(up|up)=0.492",
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.495, P(Up|после Down)=0.483",
+   "is_n": 3578,
+   "is_v": "P(up|up)=0.495",
    "oos_n": 4,
    "oos_v": 0.136,
    "ok": false,

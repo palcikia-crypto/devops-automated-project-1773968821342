@@ -111487,7 +111487,7 @@
     12790
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794486600": {
   "series": "btc-up-or-down-15m",
@@ -111510,7 +111510,7 @@
     12890
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-15m-1794487500": {
   "series": "btc-up-or-down-15m",
@@ -111533,7 +111533,7 @@
     12884
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794488400": {
   "series": "btc-up-or-down-15m",
@@ -111556,7 +111556,7 @@
     12887
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794489300": {
   "series": "btc-up-or-down-15m",
@@ -111579,7 +111579,7 @@
     12888
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-15m-1794490200": {
   "series": "btc-up-or-down-15m",
@@ -111602,7 +111602,7 @@
     12899
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-15m-1794491100": {
   "series": "btc-up-or-down-15m",
@@ -111625,7 +111625,7 @@
     12887
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794492000": {
   "series": "btc-up-or-down-15m",
@@ -111648,7 +111648,7 @@
     12833
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794492900": {
   "series": "btc-up-or-down-15m",
@@ -111671,7 +111671,7 @@
     12842
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794493800": {
   "series": "btc-up-or-down-15m",
@@ -111694,7 +111694,7 @@
     12841
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794494700": {
   "series": "btc-up-or-down-15m",
@@ -111717,7 +111717,7 @@
     12831
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794495600": {
   "series": "btc-up-or-down-15m",
@@ -111740,7 +111740,7 @@
     12845
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794496500": {
   "series": "btc-up-or-down-15m",
@@ -111763,7 +111763,7 @@
     12845
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "btc-updown-15m-1794497400": {
   "series": "btc-up-or-down-15m",
@@ -111786,7 +111786,7 @@
     12316
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "btc-updown-15m-1794498300": {
   "series": "btc-up-or-down-15m",
@@ -111809,7 +111809,7 @@
     12727
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-5m-1794445200": {
   "series": "eth-up-or-down-5m",
@@ -112827,7 +112827,7 @@
     7131
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794485700": {
   "series": "eth-up-or-down-15m",
@@ -112850,7 +112850,7 @@
     6689
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794486600": {
   "series": "eth-up-or-down-15m",
@@ -112873,7 +112873,7 @@
     6787
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794487500": {
   "series": "eth-up-or-down-15m",
@@ -112896,7 +112896,7 @@
     6787
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794488400": {
   "series": "eth-up-or-down-15m",
@@ -112919,7 +112919,7 @@
     6779
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794489300": {
   "series": "eth-up-or-down-15m",
@@ -112942,7 +112942,7 @@
     6787
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794490200": {
   "series": "eth-up-or-down-15m",
@@ -112965,7 +112965,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794491100": {
   "series": "eth-up-or-down-15m",
@@ -112988,7 +112988,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794492000": {
   "series": "eth-up-or-down-15m",
@@ -113011,7 +113011,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794492900": {
   "series": "eth-up-or-down-15m",
@@ -113034,7 +113034,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794493800": {
   "series": "eth-up-or-down-15m",
@@ -113057,7 +113057,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794494700": {
   "series": "eth-up-or-down-15m",
@@ -113080,7 +113080,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794495600": {
   "series": "eth-up-or-down-15m",
@@ -113103,7 +113103,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794496500": {
   "series": "eth-up-or-down-15m",
@@ -113126,7 +113126,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 1
  },
  "eth-updown-15m-1794497400": {
   "series": "eth-up-or-down-15m",
@@ -113149,7 +113149,7 @@
     6775
    ]
   ],
-  "outcome": null
+  "outcome": 0
  },
  "eth-updown-15m-1794498300": {
   "series": "eth-up-or-down-15m",
