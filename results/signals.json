@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:33:46Z",
+ "updated": "2026-12-06T12:36:15Z",
  "scanned": 200,
  "signals": [
   {
@@ -9,27 +9,12 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 10007657 против среднего 1617186",
-   "liq": 273208,
-   "v24": 10007657,
+   "note": "объём 24ч 8687051 против среднего 1842318",
+   "liq": 267228,
+   "v24": 8687051,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 25.9,
-   "tradeable": false
-  },
-  {
-   "strategy": "vols",
-   "slug": "will-bitcoin-reach-250000-by-december-31-2026-579-442",
-   "question": "Will Bitcoin reach $250,000 by December 31, 2026?",
-   "outcome": "-",
-   "price": 0,
-   "edge": 0,
-   "note": "объём 24ч 149524 против среднего 47735",
-   "liq": 162225,
-   "v24": 149524,
-   "z": 0.0,
-   "end": "2027-01-01",
-   "days_left": 25.9,
+   "days_left": 25.5,
    "tradeable": false
   },
   {
@@ -39,12 +24,42 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 9711 против среднего 2314",
-   "liq": 161832,
-   "v24": 9711,
+   "note": "объём 24ч 10448 против среднего 2499",
+   "liq": 164705,
+   "v24": 10448,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 25.9,
+   "days_left": 25.5,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "will-bitcoin-reach-170000-by-december-31-2026-335-688-943",
+   "question": "Will Bitcoin reach $170,000 by December 31, 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 34885 против среднего 7217",
+   "liq": 163576,
+   "v24": 34885,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 25.5,
+   "tradeable": false
+  },
+  {
+   "strategy": "vols",
+   "slug": "clarity-act-signed-into-law-in-2026",
+   "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+   "outcome": "-",
+   "price": 0,
+   "edge": 0,
+   "note": "объём 24ч 334945 против среднего 64747",
+   "liq": 162950,
+   "v24": 334945,
+   "z": 0.0,
+   "end": "2027-01-01",
+   "days_left": 25.5,
    "tradeable": false
   }
  ]
