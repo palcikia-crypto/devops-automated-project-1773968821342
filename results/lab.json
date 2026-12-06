@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T22:43:52Z",
+ "updated": "2026-12-06T03:33:46Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 0 из 8 гипотез.",
- "settled_this_run": 27,
+ "settled_this_run": 0,
  "backfilled": 0,
  "base_up_rate": 0.482,
  "data": {
