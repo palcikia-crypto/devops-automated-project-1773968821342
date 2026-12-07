@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:21:09Z",
+ "updated": "2026-12-07T11:56:41Z",
  "scanned": 200,
  "signals": [
   {
@@ -9,27 +9,27 @@
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 23622 против среднего 6289",
-   "liq": 388348,
-   "v24": 23622,
+   "note": "объём 24ч 24549 против среднего 6260",
+   "liq": 380111,
+   "v24": 24549,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 24.9,
+   "days_left": 24.5,
    "tradeable": false
   },
   {
    "strategy": "vols",
-   "slug": "clarity-act-signed-into-law-in-2026",
-   "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+   "slug": "will-ethereum-reach-10000-by-december-31-2026",
+   "question": "Will Ethereum reach $10,000 by December 31, 2026?",
    "outcome": "-",
    "price": 0,
    "edge": 0,
-   "note": "объём 24ч 456498 против среднего 83987",
-   "liq": 254426,
-   "v24": 456498,
+   "note": "объём 24ч 14336 против среднего 4510",
+   "liq": 166212,
+   "v24": 14336,
    "z": 0.0,
    "end": "2027-01-01",
-   "days_left": 24.9,
+   "days_left": 24.5,
    "tradeable": false
   }
  ]
