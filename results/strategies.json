@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:00:07Z",
+ "updated": "2026-12-09T23:21:43Z",
  "rule_v2": {
   "status": "⏳ копим данные",
   "ev_oos": null,
@@ -13,8 +13,8 @@
  "streak_v1": {
   "status": "⏳ копим данные",
   "probs": {
-   "after_up": 0.482,
-   "after_down": 0.495
+   "after_up": 0.471,
+   "after_down": 0.485
   },
   "oos": {
    "n": 0,
