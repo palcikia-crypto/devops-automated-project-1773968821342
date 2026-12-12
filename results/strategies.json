@@ -1,21 +1,17 @@
 {
- "updated": "2026-12-11T21:30:09Z",
+ "updated": "2026-12-12T11:27:38Z",
  "rule_v2": {
   "status": "⏳ копим данные",
   "ev_oos": null,
   "n_oos": 0
  },
- "golden": [
-  "Время суток не влияет на исход Up/Down"
- ],
- "patterns": [
-  "Стрики не дают эджа (эффективность) | P(Up) после серии k в пределах 50±10%"
- ],
+ "golden": [],
+ "patterns": [],
  "streak_v1": {
   "status": "⏳ копим данные",
   "probs": {
-   "after_up": 0.53,
-   "after_down": 0.432
+   "after_up": null,
+   "after_down": null
   },
   "oos": {
    "n": 0,
